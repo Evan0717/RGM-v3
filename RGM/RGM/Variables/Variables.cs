@@ -98,7 +98,7 @@ namespace RGM.Variables
             "Lighthouse1",
             "TarkovStreet", 
             "Airplane6",
-            "FNAF2",
+            "FNAF2"
         ];
 
         public static readonly List<string> MediumMaps =
@@ -106,8 +106,7 @@ namespace RGM.Variables
             "SnowForest",
             "NoMercyCP1v1",
             // "VirtualWorld",
-            "Airship",
-            
+            "Airship"
         ];
 
         public static readonly List<string> LargeMaps =
@@ -117,6 +116,8 @@ namespace RGM.Variables
             "OperationHarvest",
             "DeathInAir4",
             "Castle",
+            "BarotraumaWinterhalter3",
+            "City17v3"
         ];
         
         public static readonly List<string> Specials =
