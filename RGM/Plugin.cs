@@ -31,6 +31,11 @@ namespace RGM
         public override Version Version { get; } = new(4, 0, 0);
         public override Version RequiredExiledVersion { get; } = new(10, 0, 0, 0);
 
+        public Main()
+        {
+            ExiledDecontaminationPatchFix.Apply();
+        }
+
         public override void OnEnabled()
         {
             Instance = this;
